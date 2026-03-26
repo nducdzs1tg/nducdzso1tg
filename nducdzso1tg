@@ -1,0 +1,6 @@
+Config ={
+    namescript = "nducdzso1tg",~~Tên Script
+    logoscript ="1768976723",ID Logo Script
+    tacgia ="mấy thằng Tày bt cái gì"~~Tên Tác Giả
+}
+loadstring(game:HttpGet("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/main/BananaHub.lua"))() 
